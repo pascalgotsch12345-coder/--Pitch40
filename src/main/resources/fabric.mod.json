@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pitch40",
+  "version": "1.4.0",
+  "name": "Pitch40",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.p40.Pitch40"] },
+  "mixins": ["pitch40.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
