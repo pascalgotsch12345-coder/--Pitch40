@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "pitch40",
-  "version": "1.4.0",
-  "name": "Pitch40",
+  "id": "anarchyclient",
+  "version": "1.0.0",
+  "name": "Anarchy Client",
   "environment": "client",
-  "entrypoints": { "client": ["dev.p40.Pitch40"] },
-  "mixins": ["pitch40.mixins.json"],
+  "mixins": ["anarchyclient.mixins.json"],
+  "entrypoints": { "client": ["me.anarchy.AnarchyClient"] },
   "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
 }

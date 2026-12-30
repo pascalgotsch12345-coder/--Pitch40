@@ -4,4 +4,4 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-rootProject.name = 'pitch40'
+rootProject.name = 'anarchy-client'
